@@ -1,0 +1,38 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+============================================================
+  MONTHLY DUAL MOMENTUM — pre-registered test (v5)
+  rules: docs/preregistration-dual-momentum.md
+  lookback 252d, 10bp per side
+============================================================
+
+  PRIMARY (post-publication)  2015-01-02 to 2026-08-31  (11.7y)
+                            DUAL MOM         SPY
+  total return                   84%        347%
+  CAGR                          5.4%       13.7%
+  Sharpe                        0.42        0.85
+  max drawdown                -38.1%      -32.0%
+  switches                        24
+
+  robustness
+    50bp/side: Sharpe 0.31 vs SPY 0.84  FAIL
+    lookback 126d: Sharpe 0.40 vs SPY 0.85  no
+    lookback 189d: Sharpe 0.38 vs SPY 0.85  no
+    neighbors passing: 0/2  FAIL
+    halves: Sharpe 0.04 / 0.80  ok
+
+  REPLICATION (overlaps the book's research period)  2004-01-02 to 2014-12-31  (11.0y)
+                            DUAL MOM         SPY
+  total return                  218%        130%
+  CAGR                         11.1%        7.9%
+  Sharpe                        0.81        0.49
+  max drawdown                -22.8%      -55.4%
+  switches                        13
+  replication: ok
+
+  main rule: Sharpe FAIL, drawdown FAIL (needs <= 60% of SPY's)
+
+============================================================
+  VERDICT: REJECT
+  A PASS earns automated paper trading, not real money.
+============================================================
+

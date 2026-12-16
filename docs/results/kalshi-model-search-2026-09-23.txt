@@ -1,0 +1,31 @@
+  kalshi search: 8623 markets, 0 failed
+  coinbase search: 0/442
+  coinbase search: 200/442
+  coinbase search: 400/442
+  coinbase search: 132595 minutes
+========================================================================
+  KALSHI MODEL SEARCH — pre-registered (v8), SEARCH SET
+  rules: docs/preregistration-kalshi-model.md
+  8616 markets 2026-06-22 to 2026-09-20
+========================================================================
+
+  searched 105 configurations; 105 had >= 300 trades
+    k    W  theta  trades   win%  c/trade   $/day   lower
+    4   30     8c     889    55%   +1.53c   +0.15   -0.14
+    6   30     8c     976    47%   +0.31c   +0.03   -0.26
+    4   60     8c     748    54%   +0.22c   +0.02   -0.26
+    6   60     8c     894    43%   -0.26c   -0.03   -0.32
+    4   30     6c    1516    53%   +0.54c   +0.09   -0.32
+  positive lower bound: 0 of 105 configurations
+
+  WINNER: minute 4, vol window 30, threshold 8c   lower bound -0.136
+  No configuration has a positive lower bound even in-sample.
+  VERDICT: REJECT (holdout not downloaded, per pre-registration)
+
+
+  diagnostic (not part of the verdict): prediction accuracy, Brier score (lower = better)
+   minute    model  Kalshi mid  markets
+        2   0.2263      0.2236     8610
+        6   0.1781      0.1748     8610
+       10   0.1315      0.1251     8309
+       13   0.1248      0.1107     5091

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 230" width="980" height="230" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="980" height="230" rx="12" fill="#1a1a19"/>
+<text x="20" y="36" font-size="17" font-weight="700" fill="#ffffff">How every experiment was run</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c3c2b7"/></marker></defs>
+<rect x="20" y="64" width="168" height="118" rx="10" fill="#242422" stroke="#3d3c38" stroke-width="1.5"/>
+<circle cx="42" cy="88" r="12" fill="#3987e5"/>
+<text x="42" y="93" font-size="13" font-weight="700" fill="#1a1a19" text-anchor="middle">1</text>
+<text x="34" y="126" font-size="14.5" font-weight="700" fill="#ffffff">Write the rules</text>
+<text x="34" y="148" font-size="12.5" fill="#c3c2b7">strategy + pass/fail bar,</text>
+<text x="34" y="165" font-size="12.5" fill="#c3c2b7">before any results</text>
+<line x1="191" y1="123.0" x2="212" y2="123.0" stroke="#c3c2b7" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="216" y="64" width="168" height="118" rx="10" fill="#242422" stroke="#3d3c38" stroke-width="1.5"/>
+<circle cx="238" cy="88" r="12" fill="#3987e5"/>
+<text x="238" y="93" font-size="13" font-weight="700" fill="#1a1a19" text-anchor="middle">2</text>
+<text x="230" y="126" font-size="14.5" font-weight="700" fill="#ffffff">Commit to git</text>
+<text x="230" y="148" font-size="12.5" fill="#c3c2b7">timestamped, public,</text>
+<text x="230" y="165" font-size="12.5" fill="#c3c2b7">can't be edited quietly</text>
+<line x1="387" y1="123.0" x2="408" y2="123.0" stroke="#c3c2b7" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="412" y="64" width="168" height="118" rx="10" fill="#242422" stroke="#3d3c38" stroke-width="1.5"/>
+<circle cx="434" cy="88" r="12" fill="#3987e5"/>
+<text x="434" y="93" font-size="13" font-weight="700" fill="#1a1a19" text-anchor="middle">3</text>
+<text x="426" y="126" font-size="14.5" font-weight="700" fill="#ffffff">Build + self-test</text>
+<text x="426" y="148" font-size="12.5" fill="#c3c2b7">lookahead, cost and</text>
+<text x="426" y="165" font-size="12.5" fill="#c3c2b7">invariant tests</text>
+<line x1="583" y1="123.0" x2="604" y2="123.0" stroke="#c3c2b7" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="608" y="64" width="168" height="118" rx="10" fill="#242422" stroke="#3d3c38" stroke-width="1.5"/>
+<circle cx="630" cy="88" r="12" fill="#3987e5"/>
+<text x="630" y="93" font-size="13" font-weight="700" fill="#1a1a19" text-anchor="middle">4</text>
+<text x="622" y="126" font-size="14.5" font-weight="700" fill="#ffffff">Download data</text>
+<text x="622" y="148" font-size="12.5" fill="#c3c2b7">run the test</text>
+<text x="622" y="165" font-size="12.5" fill="#c3c2b7">by those rules</text>
+<line x1="779" y1="123.0" x2="800" y2="123.0" stroke="#c3c2b7" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="804" y="64" width="168" height="118" rx="10" fill="#242422" stroke="#3d3c38" stroke-width="1.5"/>
+<circle cx="826" cy="88" r="12" fill="#3987e5"/>
+<text x="826" y="93" font-size="13" font-weight="700" fill="#1a1a19" text-anchor="middle">5</text>
+<text x="818" y="126" font-size="14.5" font-weight="700" fill="#ffffff">Verdict by the rules</text>
+<text x="818" y="148" font-size="12.5" fill="#c3c2b7">no tuning afterward;</text>
+<text x="818" y="165" font-size="12.5" fill="#c3c2b7">a change = new version</text>
+<text x="20" y="216" font-size="13" fill="#c3c2b7">Steps 1–2 are what make a result believable: the git history proves the rules came before the data.</text>
+</svg>

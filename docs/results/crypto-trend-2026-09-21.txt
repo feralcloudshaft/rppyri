@@ -1,0 +1,50 @@
+============================================================
+  CRYPTO TREND FILTER — pre-registered test (v3-crypto-trend)
+  rules: docs/preregistration-crypto.md
+  SMA 200, 100bp per side
+============================================================
+
+  BTC-USD  2015-04-05 to 2026-09-19  (11.5y)
+                               TREND        HOLD
+  total return                12127%      31564%
+  CAGR                         52.1%       65.3%
+  Sharpe                        1.06        1.10
+  max drawdown                -71.6%      -83.4%
+  round trips                     37
+
+  robustness
+    200bp/side: Sharpe 0.94 vs hold 1.10  FAIL
+    SMA 100: Sharpe 1.01 vs hold 1.05  no
+    SMA 150: Sharpe 1.26 vs hold 1.10  ok
+    SMA 250: Sharpe 1.05 vs hold 1.11  no
+    neighbors passing: 1/3  FAIL
+    halves: Sharpe 1.51 / 0.46  ok
+
+  main rule: Sharpe FAIL, drawdown FAIL (needs <= 60% of hold's)
+  => BTC-USD: REJECT
+
+  ETH-USD  2018-05-28 to 2026-09-19  (8.3y)
+                               TREND        HOLD
+  total return                 1284%        357%
+  CAGR                         37.2%       20.1%
+  Sharpe                        0.84        0.64
+  max drawdown                -73.3%      -86.4%
+  round trips                     22
+
+  robustness
+    200bp/side: Sharpe 0.75 vs hold 0.64  ok
+    SMA 100: Sharpe 0.55 vs hold 0.56  no
+    SMA 150: Sharpe 0.73 vs hold 0.69  ok
+    SMA 250: Sharpe 0.73 vs hold 0.67  ok
+    neighbors passing: 2/3  ok
+    halves: Sharpe 1.03 / 0.60  ok
+
+  main rule: Sharpe ok, drawdown FAIL (needs <= 60% of hold's)
+  => ETH-USD: PARTIAL
+
+============================================================
+  OVERALL: REJECT
+  BTC/ETH are survivors chosen with hindsight. No result here
+  authorizes live money; a PASS earns paper trading only.
+============================================================
+

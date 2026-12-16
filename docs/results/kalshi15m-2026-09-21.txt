@@ -1,0 +1,18 @@
+========================================================================
+  KALSHI 15-MIN BTC — pre-registered test (v4-kalshi15m)
+  rules: docs/preregistration-kalshi15m.md
+  8623 settled windows, 2026-06-22 to 2026-09-20
+  P&L per 1 contract ($1 payout), after Kalshi taker fees
+========================================================================
+
+  B0 calibration (buy YES at minute 1): n=8617  mean -2.05c/trade  (se 0.52c)  ok
+
+  strategy                   trades   win%  c/trade   $/day   lower  half1  half2  verdict
+  S1 buy the leader            8315    82%   -0.92c   -0.84   -1.71  -0.27  -1.42  REJECT
+  S2 late snipe                1485    92%   -2.19c   -0.36   -0.60  -0.10  -0.62  REJECT
+  S3 buy cheap, sell +15c      3934    32%   -4.53c   -1.96   -2.36  -1.87  -2.05  REJECT
+
+  lower = mean daily P&L - 2.4 x standard error; must be > 0 to pass.
+  Minute-close quotes; real fills against faster bots are likely worse.
+  No result here authorizes live money.
+

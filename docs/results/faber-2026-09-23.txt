@@ -1,0 +1,31 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+==================================================================
+  FABER 10-MONTH TREND ALLOCATION — pre-registered test (v10)
+  rules: docs/preregistration-faber.md
+==================================================================
+
+  2008-01-02 to 2026-08-31  (18.7y), post-publication
+                          FABER  SAME 5, HELD     SPY*
+  annual return            4.5%          6.0%    11.2%
+  Sharpe                   0.61          0.49     0.65
+  max drawdown           -14.7%        -47.4%   -52.6%
+  * SPY is context only; the verdict compares against the same 5 ETFs held.
+
+  robustness
+    50bp: Sharpe 0.42 vs 0.48
+    8-month average: Sharpe 0.61  ok
+    12-month average: Sharpe 0.65  ok
+    halves: Sharpe 0.34 / 0.96
+
+  checks
+    Sharpe >= same-5 held          ok
+    drawdown <= 60% of held        ok
+    Sharpe >= held at 50bp         FAIL
+    lookback neighbors             ok
+    both halves Sharpe > 0         ok
+
+==================================================================
+  VERDICT: REJECT
+  A PASS earns automated paper trading, not real money.
+==================================================================
+

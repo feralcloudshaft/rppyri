@@ -1,0 +1,29 @@
+==================================================================
+  COPY-TRADING CONGRESS — pre-registered test (v6)
+  rules: docs/preregistration-copy-congress.md
+==================================================================
+
+  PART A: NANC (live copy-trading ETF)  2023-02-08 to 2026-08-31  (3.6y)
+                          NANC       SPY      QQQ*
+  total return          108.6%     95.3%    140.3%
+  Sharpe                  1.32      1.34      1.34
+  first half             57.4%     47.3%     67.3%
+  second half            32.5%     32.6%     43.7%
+  * QQQ is context only (NANC leans toward big tech); not part of the verdict.
+  Part A: REJECT
+
+  PART B: copy Senate purchases at the next open after FILING, hold 126 days
+  filings 2014–2020: 2760 purchases, 2190 priced, 570 dropped (no price data, mostly delisted)
+  mean excess return vs SPY   +1.03% per trade  (clustered se 0.91%)
+  lower bound (mean − 2 se)   -0.79%   needs > 0
+  beat SPY                    48% of trades
+  halves: 2014–2017 +2.03%   2018–2020 +0.23%
+  Part B: REJECT
+
+  illustration (NOT the test): entering on the TRANSACTION date
+  mean excess +0.32% per trade (se 0.89%), vs +1.03% when entering at disclosure
+
+==================================================================
+  VERDICT: REJECT
+==================================================================
+

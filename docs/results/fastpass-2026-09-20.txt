@@ -1,0 +1,57 @@
+Downloading 51 symbols from 2013-11-27 (400d warm-up before 2015-01-01)...
+Loaded 50 tickers.
+
+
+==================================================================
+  SIGNAL FAST-PASS — exploratory rejection screen, NOT V1
+  2015-01-02 to 2026-09-18  (11.7y)
+==================================================================
+  FUNNEL
+    days with candidates       1650
+    raw candidates             6475
+    shortlisted (LLM would see)   4715
+    entries attempted          1242
+    entries filled             1225
+    blocked: no slot           3364
+    blocked: daily entry cap   53
+    blocked: cash floor        56
+    blocked: re-check at open  16
+    expired: no next bar       0
+    exits deferred (no bar)    0
+
+  TRADES
+    closed                     1225
+    win rate                   61.1%
+    expectancy/trade           +0.163%
+    profit factor              1.10
+      exit target               1078
+      exit stop                 89
+      exit regime               39
+      exit time                 17
+      exit eod                  2
+
+                               STRATEGY     SPY B&H
+  total return                    22.4%      350.0%
+  CAGR                             1.7%            
+  Sharpe                           0.31        0.82
+  Sortino                          0.36            
+  max drawdown                   -16.5%      -33.7%
+  final equity             $    306.03
+==================================================================
+  BY YEAR
+    2016     -0.8%
+    2017    +15.5%
+    2018     -3.9%
+    2019     -3.1%
+    2020     -1.3%
+    2021     +8.7%
+    2022     -4.3%
+    2023     +6.1%
+    2024     +3.7%
+    2025     -2.0%
+    2026     +3.1%
+==================================================================
+  Universe is today's mega-caps chosen with knowledge of 2026.
+  No Sharpe threshold clears that. A strong result earns a
+  point-in-time test — it does not authorize capital.
+

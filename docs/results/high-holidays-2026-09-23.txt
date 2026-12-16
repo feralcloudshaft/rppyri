@@ -1,0 +1,24 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+================================================================
+  "SELL ROSH HASHANAH, BUY YOM KIPPUR" — pre-registered test (v7)
+  rules: docs/preregistration-rosh-hashanah.md
+  S&P 500 price index, 1950–2026, 77 years
+================================================================
+
+  window length: 6–8 trading days (median 8)
+  mean window return      -0.16%  (se 0.34%)
+  random windows, same yr +0.26%  on average
+  windows that fell       51% of years
+  p-value (one-sided)     0.077   needs < 0.05
+  halves: 1950–1987 -0.07%   1988–2026 -0.24%   (both must be < 0)
+
+  strategy vs holding, 10bp per side:
+    hold      total     46155%   annual 8.33%
+    strategy  total     46255%   annual 8.33%
+
+  checks: p-value FAIL, halves ok, beats holding ok
+
+================================================================
+  VERDICT: REJECT
+================================================================
+
